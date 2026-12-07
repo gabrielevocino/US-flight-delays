@@ -1,0 +1,14 @@
+archive/
+*.csv
+*.parquet
+
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+.ipynb_checkpoints/
+*.DS_Store
+.vscode/settings.json
